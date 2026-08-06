@@ -13,15 +13,39 @@ const fraunces = Fraunces({
   variable: '--font-fraunces',
 })
 
+const siteTitle = 'His E.D.G.E. — Educate. Guide. Empower.'
+const siteDescription =
+  'His E.D.G.E. is a New Jersey nonprofit that educates, guides, and empowers adolescent boys, young men, and their families through health awareness — with a current focus on testicular cancer.'
+
 export const metadata: Metadata = {
-  title: 'His E.D.G.E. — Educate. Guide. Empower.',
-  description:
-    'His E.D.G.E. is a New Jersey nonprofit that educates, guides, and empowers adolescent boys, young men, and their families through health awareness — with a current focus on testicular cancer.',
+  title: siteTitle,
+  description: siteDescription,
   generator: 'v0.app',
+  applicationName: 'His E.D.G.E.',
   icons: {
     icon: [{ url: '/his-edge-logo.jpeg', type: 'image/jpeg' }],
     shortcut: '/his-edge-logo.jpeg',
     apple: '/his-edge-logo.jpeg',
+  },
+  openGraph: {
+    type: 'website',
+    siteName: 'His E.D.G.E.',
+    title: siteTitle,
+    description: siteDescription,
+    images: [
+      {
+        url: '/his-edge-logo.jpeg',
+        width: 1200,
+        height: 1200,
+        alt: 'His E.D.G.E. — a New Jersey nonprofit corporation logo',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary',
+    title: siteTitle,
+    description: siteDescription,
+    images: ['/his-edge-logo.jpeg'],
   },
 }
 
