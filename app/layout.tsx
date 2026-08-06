@@ -18,6 +18,11 @@ export const metadata: Metadata = {
   description:
     'His E.D.G.E. is a New Jersey nonprofit that educates, guides, and empowers adolescent boys, young men, and their families through health awareness — with a current focus on testicular cancer.',
   generator: 'v0.app',
+  icons: {
+    icon: [{ url: '/his-edge-logo.jpeg', type: 'image/jpeg' }],
+    shortcut: '/his-edge-logo.jpeg',
+    apple: '/his-edge-logo.jpeg',
+  },
 }
 
 export const viewport: Viewport = {
