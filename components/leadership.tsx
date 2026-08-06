@@ -42,12 +42,12 @@ export function Leadership() {
             </div>
 
             <a
-              href="https://www.linkedin.com"
+              href="https://www.linkedin.com/in/kelly-cannizzo-5a720a86"
               target="_blank"
               rel="noopener noreferrer"
               className="mt-7 inline-flex items-center gap-2 text-base font-semibold text-primary transition-colors hover:text-primary/80"
             >
-              Connect on LinkedIn
+              Connect with Kelly on LinkedIn
               <ArrowRight className="h-4 w-4" />
             </a>
           </div>
