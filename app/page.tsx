@@ -12,6 +12,12 @@ export default function Page() {
     <div className="min-h-dvh">
       <SiteHeader />
       <main>
+        <p className="sr-only">
+          His E.D.G.E. is a New Jersey nonprofit corporation dedicated to testicular cancer
+          awareness, early detection, and men&apos;s health education for adolescent boys, young
+          men, and their families. Our mission is to educate, guide, and empower young men to
+          understand their health and catch warning signs early.
+        </p>
         <Hero />
         <Mission />
         <Focus />
