@@ -5,9 +5,14 @@ const pillars = [
     body: 'Health awareness and education for adolescent and young adult males and their families.',
   },
   {
+    letter: 'D',
+    title: 'Discuss',
+    body: 'Open, honest conversations that break the stigma around young men’s health.',
+  },
+  {
     letter: 'G',
     title: 'Guide',
-    body: 'Meaningful conversations and open communication around boys’ health.',
+    body: 'Meaningful support and direction for boys and the families who care for them.',
   },
   {
     letter: 'E',
@@ -44,7 +49,7 @@ export function Mission() {
           </div>
         </div>
 
-        <div className="mt-16 grid gap-5 md:grid-cols-3">
+        <div className="mt-16 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {pillars.map((p) => (
             <div
               key={p.title}

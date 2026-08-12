@@ -26,7 +26,7 @@ export function SiteFooter() {
                   His E.D.G.E.
                 </span>
                 <span className="mt-1 text-[10px] font-medium uppercase tracking-[0.18em] text-muted-foreground">
-                  Educate · Guide · Empower
+                  Educate · Discuss · Guide · Empower
                 </span>
               </span>
             </div>
