@@ -1,7 +1,9 @@
+import { Reveal } from '@/components/reveal'
+
 export function QuoteBand() {
   return (
     <section className="border-t border-border/70 bg-card">
-      <div className="mx-auto max-w-4xl px-5 py-14 text-center md:px-8 md:py-20">
+      <Reveal className="mx-auto max-w-4xl px-5 py-14 text-center md:px-8 md:py-20">
         <p className="font-serif text-sm font-semibold uppercase tracking-[0.18em] text-primary">
           Why it matters
         </p>
@@ -12,7 +14,7 @@ export function QuoteBand() {
         <p className="mt-5 text-sm font-medium text-muted-foreground">
           Kelly Cannizzo · Founder &amp; President, His E.D.G.E.
         </p>
-      </div>
+      </Reveal>
     </section>
   )
 }
