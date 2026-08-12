@@ -4,33 +4,34 @@ const nav = [
   { label: 'Mission', href: '#mission' },
   { label: 'Our Focus', href: '#focus' },
   { label: 'Leadership', href: '#leadership' },
+  { label: 'Resources', href: '#resources' },
   { label: 'Contact', href: '#contact' },
 ]
 
 export function SiteFooter() {
   return (
     <footer className="border-t border-border/70 bg-card">
-      <div className="mx-auto max-w-6xl px-5 py-14 md:px-8">
-        <div className="grid gap-10 md:grid-cols-12">
+      <div className="mx-auto max-w-6xl px-5 py-10 md:px-8">
+        <div className="grid gap-8 md:grid-cols-12">
           <div className="md:col-span-5">
             <div className="flex items-center gap-3">
               <Image
                 src="/his-edge-logo.jpeg"
                 alt="His E.D.G.E. logo"
-                width={40}
-                height={40}
-                className="h-10 w-10 rounded-md object-contain"
+                width={36}
+                height={36}
+                className="h-9 w-9 rounded-md object-contain"
               />
               <span className="flex flex-col leading-none">
-                <span className="font-serif text-lg font-semibold tracking-tight text-foreground">
+                <span className="font-serif text-base font-semibold tracking-tight text-foreground">
                   His E.D.G.E.
                 </span>
                 <span className="mt-1 text-[10px] font-medium uppercase tracking-[0.18em] text-muted-foreground">
-                  Educate · Discuss · Guide · Empower
+                  Educate · Guide · Empower
                 </span>
               </span>
             </div>
-            <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted-foreground">
+            <p className="mt-3 max-w-sm text-sm leading-relaxed text-muted-foreground">
               A New Jersey Nonprofit Corporation, educating and empowering young men and their
               families through health awareness.
             </p>
@@ -40,7 +41,7 @@ export function SiteFooter() {
             <span className="text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">
               Explore
             </span>
-            <ul className="mt-4 flex flex-col gap-3 text-sm">
+            <ul className="mt-3 flex flex-col gap-2 text-sm">
               {nav.map((l) => (
                 <li key={l.href}>
                   <a href={l.href} className="text-foreground transition-colors hover:text-primary">
@@ -55,7 +56,7 @@ export function SiteFooter() {
             <span className="text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">
               Connect
             </span>
-            <ul className="mt-4 flex flex-col gap-3 text-sm">
+            <ul className="mt-3 flex flex-col gap-2 text-sm">
               <li>
                 <a
                   href="mailto:hisedgenj@gmail.com"
@@ -88,7 +89,7 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col gap-2 border-t border-border/70 pt-6 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-8 flex flex-col gap-2 border-t border-border/70 pt-5 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-xs text-muted-foreground">
             © {new Date().getFullYear()} His E.D.G.E. All rights reserved.
           </p>
