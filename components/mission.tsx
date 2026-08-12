@@ -2,7 +2,7 @@ import { Reveal } from '@/components/reveal'
 
 const pillars = [
   {
-    letter: 'D',
+    letter: 'ED',
     title: 'Educate',
     body: 'We share clear, honest health information so young men and their families know the warning signs and understand what to watch for.',
   },
@@ -50,7 +50,11 @@ export function Mission() {
           {pillars.map((p, i) => (
             <Reveal key={p.title} delay={i * 80}>
               <div className="h-full rounded-2xl border border-border bg-background p-6 transition-all duration-200 hover:-translate-y-1 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5">
-                <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-primary/10 font-serif text-xl font-semibold text-primary">
+                <div
+                  className={`inline-flex h-11 min-w-11 items-center justify-center rounded-xl bg-primary/10 px-2 font-serif font-semibold text-primary ${
+                    p.letter.length > 1 ? 'text-base' : 'text-xl'
+                  }`}
+                >
                   {p.letter}
                 </div>
                 <h3 className="mt-4 font-serif text-xl font-semibold text-foreground">
