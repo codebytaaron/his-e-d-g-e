@@ -4,6 +4,7 @@ const nav = [
   { label: 'Mission', href: '#mission' },
   { label: 'Our Focus', href: '#focus' },
   { label: 'Leadership', href: '#leadership' },
+  { label: 'Resources', href: '#resources' },
   { label: 'Contact', href: '#contact' },
 ]
 
