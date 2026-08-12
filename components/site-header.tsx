@@ -31,7 +31,7 @@ export function SiteHeader() {
               His E.D.G.E.
             </span>
             <span className="mt-1 text-[10px] font-medium uppercase tracking-[0.18em] text-muted-foreground">
-              Educate · Discuss · Guide · Empower
+              Educate · Guide · Empower
             </span>
           </span>
         </a>
