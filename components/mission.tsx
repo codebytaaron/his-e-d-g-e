@@ -2,7 +2,7 @@ import { Reveal } from '@/components/reveal'
 
 const pillars = [
   {
-    letter: 'E',
+    letter: 'D',
     title: 'Educate',
     body: 'We share clear, honest health information so young men and their families know the warning signs and understand what to watch for.',
   },
