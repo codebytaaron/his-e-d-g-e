@@ -3,8 +3,8 @@ import { Mail } from 'lucide-react'
 export function GetInvolved() {
   return (
     <section id="contact" className="scroll-mt-20 bg-primary text-primary-foreground">
-      <div className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
-        <div className="grid gap-10 md:grid-cols-12 md:items-end md:gap-16">
+      <div className="mx-auto max-w-6xl px-5 py-14 md:px-8 md:py-20">
+        <div className="grid gap-8 md:grid-cols-12 md:items-end md:gap-14">
           <div className="md:col-span-8">
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary-foreground/70">
               Get Involved
@@ -12,7 +12,7 @@ export function GetInvolved() {
             <h2 className="mt-4 text-balance font-serif text-4xl font-semibold leading-tight tracking-tight md:text-5xl">
               Let&apos;s work together.
             </h2>
-            <p className="mt-5 max-w-2xl text-pretty text-lg leading-relaxed text-primary-foreground/85">
+            <p className="mt-4 max-w-2xl text-pretty text-lg leading-relaxed text-primary-foreground/85">
               We look forward to connecting with families, educators, coaches, healthcare
               professionals, community leaders, and fellow supporters who believe in this mission.
             </p>

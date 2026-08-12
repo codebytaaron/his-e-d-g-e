@@ -21,7 +21,7 @@ const diagnosedResources = [
 export function Resources() {
   return (
     <section id="resources" className="scroll-mt-20 bg-secondary/40">
-      <div className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
+      <div className="mx-auto max-w-6xl px-5 py-14 md:px-8 md:py-20">
         <div className="max-w-3xl">
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary">
             Resources
@@ -29,13 +29,13 @@ export function Resources() {
           <h2 className="mt-4 text-balance font-serif text-3xl font-semibold leading-tight tracking-tight text-foreground md:text-4xl">
             Support for wherever you are in this journey.
           </h2>
-          <p className="mt-5 text-pretty text-lg leading-relaxed text-muted-foreground">
+          <p className="mt-4 text-pretty text-lg leading-relaxed text-muted-foreground">
             Whether you&apos;re still learning the warning signs or navigating a diagnosis, you
             shouldn&apos;t have to figure it out alone. Here&apos;s where we&apos;re starting.
           </p>
         </div>
 
-        <div className="mt-14 grid gap-10 lg:grid-cols-2 lg:gap-8">
+        <div className="mt-10 grid gap-8 lg:grid-cols-2 lg:gap-8">
           {/* For the Undiagnosed */}
           <div>
             <div className="flex items-center gap-2.5">
@@ -47,7 +47,7 @@ export function Resources() {
               </h3>
             </div>
 
-            <div className="mt-6 rounded-2xl border border-dashed border-border bg-card/60 p-8 text-center">
+            <div className="mt-5 rounded-2xl border border-dashed border-border bg-card/60 p-6 text-center">
               <p className="text-base font-medium text-foreground">Coming soon</p>
               <p className="mt-2 text-pretty leading-relaxed text-muted-foreground">
                 We&apos;re carefully compiling trusted education and early-awareness resources for
@@ -68,14 +68,14 @@ export function Resources() {
               </h3>
             </div>
 
-            <div className="mt-6 flex flex-col gap-4">
+            <div className="mt-5 flex flex-col gap-3">
               {diagnosedResources.map((r) => (
                 <a
                   key={r.name}
                   href={r.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group flex items-start justify-between gap-4 rounded-2xl border border-border bg-card p-6 transition-colors hover:border-primary/40"
+                  className="group flex items-start justify-between gap-4 rounded-2xl border border-border bg-card p-5 transition-colors hover:border-primary/40"
                 >
                   <div>
                     <h4 className="font-serif text-lg font-semibold text-foreground">{r.name}</h4>

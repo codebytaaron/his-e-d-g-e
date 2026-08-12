@@ -4,8 +4,8 @@ import { ArrowRight } from 'lucide-react'
 export function Leadership() {
   return (
     <section id="leadership" className="scroll-mt-20 border-t border-border/70">
-      <div className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
-        <div className="grid items-center gap-12 md:grid-cols-12 md:gap-16">
+      <div className="mx-auto max-w-6xl px-5 py-14 md:px-8 md:py-20">
+        <div className="grid items-center gap-10 md:grid-cols-12 md:gap-14">
           <div className="md:col-span-5">
             <div className="relative mx-auto max-w-sm">
               <div className="absolute -inset-3 -z-10 rounded-3xl bg-secondary/60" aria-hidden />
@@ -28,7 +28,7 @@ export function Leadership() {
             </h2>
             <p className="mt-1 text-base font-medium text-muted-foreground">Founder &amp; President</p>
 
-            <div className="mt-6 space-y-5 text-lg leading-relaxed text-muted-foreground">
+            <div className="mt-5 space-y-4 text-lg leading-relaxed text-muted-foreground">
               <p>
                 Kelly spent twenty years as an educator before founding His E.D.G.E., bringing with
                 her the values that defined her classroom: communication, compassion, and trusted
@@ -45,7 +45,7 @@ export function Leadership() {
               href="https://www.linkedin.com/in/kelly-cannizzo-5a720a86"
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-7 inline-flex items-center gap-2 text-base font-semibold text-primary transition-colors hover:text-primary/80"
+              className="mt-6 inline-flex items-center gap-2 text-base font-semibold text-primary transition-colors hover:text-primary/80"
             >
               Connect with Kelly on LinkedIn
               <ArrowRight className="h-4 w-4" />
