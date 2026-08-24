@@ -9,6 +9,7 @@ const links = [
   { label: 'Our Focus', href: '#focus' },
   { label: 'Leadership', href: '#leadership' },
   { label: 'Resources', href: '#resources' },
+  { label: 'Blog Updates', href: '#', comingSoon: true },
   { label: 'Contact', href: '#contact' },
 ]
 
@@ -18,6 +19,7 @@ export function SiteHeader() {
 
   useEffect(() => {
     const sections = links
+      .filter((l) => !l.comingSoon)
       .map((l) => document.querySelector(l.href))
       .filter((el): el is Element => Boolean(el))
 
@@ -61,16 +63,29 @@ export function SiteHeader() {
         </a>
 
         <nav className="hidden items-center gap-8 md:flex" aria-label="Primary">
-          {links.map((l) => (
-            <a
-              key={l.href}
-              href={l.href}
-              data-active={active === l.href}
-              className="nav-link text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
-            >
-              {l.label}
-            </a>
-          ))}
+          {links.map((l) =>
+            l.comingSoon ? (
+              <span
+                key={l.label}
+                aria-disabled="true"
+                className="nav-link flex items-center gap-1.5 text-sm font-medium text-muted-foreground/50"
+              >
+                {l.label}
+                <span className="rounded-full bg-muted px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-muted-foreground/70">
+                  Coming soon
+                </span>
+              </span>
+            ) : (
+              <a
+                key={l.href}
+                href={l.href}
+                data-active={active === l.href}
+                className="nav-link text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
+              >
+                {l.label}
+              </a>
+            ),
+          )}
           <a
             href="#contact"
             className="rounded-full bg-primary px-5 py-2 text-sm font-semibold text-primary-foreground transition-all duration-200 hover:-translate-y-0.5 hover:bg-primary/90 hover:shadow-md active:translate-y-0"
@@ -97,18 +112,31 @@ export function SiteHeader() {
       >
         <div className="min-h-0">
           <nav className="mx-auto flex max-w-6xl flex-col px-5 py-2" aria-label="Mobile">
-            {links.map((l) => (
-              <a
-                key={l.href}
-                href={l.href}
-                onClick={() => setOpen(false)}
-                className={`border-b border-border/50 py-3 text-sm font-medium transition-colors last:border-none ${
-                  active === l.href ? 'text-primary' : 'text-foreground'
-                }`}
-              >
-                {l.label}
-              </a>
-            ))}
+            {links.map((l) =>
+              l.comingSoon ? (
+                <span
+                  key={l.label}
+                  aria-disabled="true"
+                  className="flex items-center gap-1.5 border-b border-border/50 py-3 text-sm font-medium text-foreground/50 last:border-none"
+                >
+                  {l.label}
+                  <span className="rounded-full bg-muted px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-muted-foreground/70">
+                    Coming soon
+                  </span>
+                </span>
+              ) : (
+                <a
+                  key={l.href}
+                  href={l.href}
+                  onClick={() => setOpen(false)}
+                  className={`border-b border-border/50 py-3 text-sm font-medium transition-colors last:border-none ${
+                    active === l.href ? 'text-primary' : 'text-foreground'
+                  }`}
+                >
+                  {l.label}
+                </a>
+              ),
+            )}
             <a
               href="#contact"
               onClick={() => setOpen(false)}
