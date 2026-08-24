@@ -34,7 +34,7 @@ export function Mission() {
 
           <div className="space-y-4 text-lg leading-relaxed text-muted-foreground md:col-span-7">
             <p>
-              His E.D.G.E. is a nonprofit foundation created to educate, guide, and empower
+              His E.D.G.E. is a New Jersey nonprofit created to educate, guide, and empower
               adolescent boys and their families through health awareness, meaningful
               conversations, and community-based support.
             </p>
