@@ -91,9 +91,12 @@
       transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
     will-change: opacity, transform;
   }
+  /* Once revealed, drop the transform and layer hint so the page doesn't keep
+     dozens of GPU layers alive behind the frosted nav (that caused flicker). */
   .reveal.is-visible {
     opacity: 1;
-    transform: translateY(0);
+    transform: none;
+    will-change: auto;
   }
 
   .nav-link {

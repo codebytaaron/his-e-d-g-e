@@ -62,9 +62,9 @@ export function SiteHeader() {
   }, [open])
 
   return (
-    <header className="pointer-events-none fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-5 sm:pt-4">
+    <header className="pointer-events-none fixed inset-x-0 top-0 z-50 px-3 pt-3 [transform:translate3d(0,0,0)] [backface-visibility:hidden] sm:px-5 sm:pt-4">
       <div className="pointer-events-auto relative mx-auto max-w-5xl">
-        <div className="flex items-center justify-between gap-2 rounded-full border border-black/[0.06] bg-background/75 py-1.5 pl-2 pr-1.5 shadow-[0_1px_2px_rgba(30,20,60,0.05),0_8px_30px_-8px_rgba(30,20,60,0.14)] backdrop-blur-xl backdrop-saturate-150 lg:pr-2">
+        <div className="flex items-center justify-between gap-2 rounded-full border border-black/[0.06] bg-background/75 py-1.5 pl-2 pr-1.5 shadow-[0_1px_2px_rgba(30,20,60,0.05),0_8px_30px_-8px_rgba(30,20,60,0.14)] backdrop-blur-xl backdrop-saturate-150 [isolation:isolate] lg:pr-2">
           <a
             href="#top"
             className="flex items-center gap-2.5 rounded-full py-0.5 pr-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
