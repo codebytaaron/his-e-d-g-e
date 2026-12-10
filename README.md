@@ -1,33 +1,27 @@
-# his-e-d-g-e
+# His E.D.G.E.
 
-This is a [Next.js](https://nextjs.org) project bootstrapped with [v0](https://v0.app).
+Website for His E.D.G.E., a New Jersey 501(c)(3) nonprofit that educates, guides, and empowers adolescent boys, young men, and their families through health awareness, with a current focus on testicular cancer.
 
-## Built with v0
+**Live:** [hisedge.org](https://www.hisedge.org)
 
-This repository is linked to a [v0](https://v0.app) project. You can continue developing by visiting the link below -- start new chats to make changes, and v0 will push commits directly to this repo. Every merge to `main` will automatically deploy.
+## Stack
 
-[Continue working on v0 →](https://v0.app/chat/projects/prj_ltCz6IHXMhmXXN9faKQhJUCDHGwD)
+Next.js, React, Tailwind CSS, deployed on Vercel. Every push to `main` deploys.
 
-## Getting Started
-
-First, run the development server:
+## Develop
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+pnpm install
 pnpm dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Blog
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Posts live in `content/posts/` and are published from `/admin`. Production needs these environment variables in Vercel:
 
-## Learn More
+- `ADMIN_PASSWORD`: admin login password
+- `GITHUB_TOKEN`: token with write access to this repo, used to publish posts
 
-To learn more, take a look at the following resources:
+## Contact
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-- [v0 Documentation](https://v0.app/docs) - learn about v0 and how to use it.
+hisedgenj@gmail.com
