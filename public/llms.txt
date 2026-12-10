@@ -1,0 +1,26 @@
+# His E.D.G.E.
+
+> His E.D.G.E. is a New Jersey 501(c)(3) nonprofit corporation, based in Matawan, NJ, that educates, guides, and empowers adolescent boys, young men, and their families through health awareness. Its current focus is testicular cancer awareness and early detection.
+
+- Official name: His E.D.G.E. (also written "His EDGE")
+- Legal name: His E.D.G.E., A NJ Nonprofit Corporation
+- Status: 501(c)(3) nonprofit, New Jersey
+- Tagline: Educate · Guide · Empower
+- Who it serves: adolescent boys, young men (especially ages 15 to 35), and their families
+- Current focus: testicular cancer awareness, early detection, and self-advocacy
+- Founder & President: Kelly Cannizzo, a former educator of twenty years
+- Contact: hisedgenj@gmail.com
+- Website: https://www.hisedge.org
+
+His E.D.G.E. is a health-awareness and education nonprofit. It does not provide medical care, diagnosis, or treatment.
+
+## Pages
+
+- [Home](https://www.hisedge.org/): mission, focus, leadership, resources, and contact
+- [Blog](https://www.hisedge.org/blog): news and updates
+- [Full text for AI assistants](https://www.hisedge.org/llms-full.txt)
+
+## Official profiles
+
+- [Facebook](https://facebook.com/61581796996285)
+- [LinkedIn](https://www.linkedin.com/company/hisedge/)

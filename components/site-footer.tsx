@@ -32,7 +32,7 @@ export function SiteFooter() {
               </span>
             </div>
             <p className="mt-3 max-w-sm text-sm leading-relaxed text-muted-foreground">
-              A New Jersey Nonprofit Corporation, educating and empowering young men and their
+              A New Jersey 501(c)(3) nonprofit corporation, educating and empowering young men and their
               families through health awareness.
             </p>
           </div>
@@ -103,7 +103,7 @@ export function SiteFooter() {
           <p className="text-xs text-muted-foreground">
             © {new Date().getFullYear()} His E.D.G.E. All rights reserved.
           </p>
-          <p className="text-xs text-muted-foreground">Matawan, New Jersey</p>
+          <p className="text-xs text-muted-foreground">Matawan, New Jersey · 501(c)(3) nonprofit</p>
           <p className="text-xs text-muted-foreground">
             Site developed and maintained by{' '}
             <a

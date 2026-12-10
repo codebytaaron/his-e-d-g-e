@@ -3,7 +3,7 @@ import { ArrowRight } from 'lucide-react'
 import { Reveal } from '@/components/reveal'
 
 const markers = [
-  { label: 'NJ Nonprofit Corporation' },
+  { label: 'New Jersey 501(c)(3) Nonprofit' },
   { label: 'Family-Centered Support' },
   { label: 'Community-Driven' },
 ]
