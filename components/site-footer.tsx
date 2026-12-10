@@ -85,6 +85,16 @@ export function SiteFooter() {
                   Kelly Cannizzo on LinkedIn
                 </a>
               </li>
+              <li>
+                <a
+                  href="https://facebook.com/61581796996285"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-foreground transition-colors hover:text-primary"
+                >
+                  His E.D.G.E. on Facebook
+                </a>
+              </li>
             </ul>
           </div>
         </div>
@@ -94,6 +104,17 @@ export function SiteFooter() {
             © {new Date().getFullYear()} His E.D.G.E. All rights reserved.
           </p>
           <p className="text-xs text-muted-foreground">Matawan, New Jersey</p>
+          <p className="text-xs text-muted-foreground">
+            Site developed and maintained by{' '}
+            <a
+              href="https://www.usezylos.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline underline-offset-2 transition-colors hover:text-foreground"
+            >
+              Zylos
+            </a>
+          </p>
         </div>
       </div>
     </footer>

@@ -5,8 +5,8 @@ import { Reveal } from '@/components/reveal'
 
 export function Leadership() {
   return (
-    <section id="leadership" className="scroll-mt-20 border-t border-border/70">
-      <div className="mx-auto max-w-6xl px-5 py-14 md:px-8 md:py-20">
+    <section id="leadership" className="scroll-mt-24 border-t border-border/70">
+      <div className="mx-auto max-w-6xl px-5 py-12 md:px-8 md:py-16">
         <Reveal className="grid items-center gap-10 md:grid-cols-12 md:gap-14">
           <div className="md:col-span-5">
             <div className="relative mx-auto max-w-sm">
@@ -22,9 +22,7 @@ export function Leadership() {
           </div>
 
           <div className="md:col-span-7">
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary">
-              Leadership
-            </p>
+            <p className="flex items-center gap-3 text-sm font-medium text-primary"><span className="h-px w-6 bg-primary/40" aria-hidden />Leadership</p>
             <h2 className="mt-4 font-serif text-3xl font-semibold tracking-tight text-foreground md:text-4xl">
               Kelly Cannizzo
             </h2>

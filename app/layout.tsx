@@ -13,9 +13,9 @@ const fraunces = Fraunces({
   variable: '--font-fraunces',
 })
 
-const siteTitle = 'His E.D.G.E. — Educate. Guide. Empower.'
+const siteTitle = 'His E.D.G.E. | Educate. Guide. Empower.'
 const siteDescription =
-  'His E.D.G.E. is a New Jersey nonprofit that educates, guides, and empowers adolescent boys, young men, and their families through health awareness — with a current focus on testicular cancer.'
+  'His E.D.G.E. is a New Jersey nonprofit that educates, guides, and empowers adolescent boys, young men, and their families through health awareness, with a current focus on testicular cancer.'
 
 const siteUrl = 'https://hisedge.org'
 
@@ -77,7 +77,7 @@ export const metadata: Metadata = {
         url: '/his-edge-logo.jpeg',
         width: 1200,
         height: 1200,
-        alt: 'His E.D.G.E. — a New Jersey nonprofit corporation logo',
+        alt: 'His E.D.G.E., a New Jersey nonprofit corporation logo',
       },
     ],
   },

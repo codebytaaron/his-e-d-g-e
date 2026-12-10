@@ -45,7 +45,7 @@ export function PostForm() {
       }
       setStatus({
         state: 'success',
-        message: 'Published — it will be live in a couple of minutes after the site redeploys.',
+        message: 'Published. It will be live in a couple of minutes after the site redeploys.',
       })
       setTitle('')
       setSlug('')

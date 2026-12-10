@@ -39,7 +39,7 @@ export default function BlogIndexPage() {
 
           {posts.length === 0 ? (
             <div className="mt-10 rounded-2xl border border-dashed border-border bg-card/60 p-10 text-center">
-              <p className="text-base font-medium text-foreground">No posts yet — check back soon.</p>
+              <p className="text-base font-medium text-foreground">No posts yet. Check back soon.</p>
               <p className="mt-2 text-pretty leading-relaxed text-muted-foreground">
                 We&apos;re just getting started. New updates will show up here as soon as
                 they&apos;re published.

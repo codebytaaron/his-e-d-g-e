@@ -76,18 +76,19 @@
   }
   html {
     scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
   }
 }
 
 /* Scroll-reveal: fade + slight slide-up as sections/cards enter the viewport.
-   Calm and short (400ms) — never used for anything already on screen at load. */
+   Calm and short (400ms) and never used for anything already on screen at load. */
 @layer utilities {
   .reveal {
     opacity: 0;
-    transform: translateY(14px);
+    transform: translateY(8px);
     transition:
-      opacity 400ms ease-out,
-      transform 400ms ease-out;
+      opacity 500ms cubic-bezier(0.22, 1, 0.36, 1),
+      transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
     will-change: opacity, transform;
   }
   .reveal.is-visible {

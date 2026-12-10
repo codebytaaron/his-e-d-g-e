@@ -9,7 +9,7 @@ const pillars = [
   {
     letter: 'G',
     title: 'Guide',
-    body: 'We help open up the conversations around boys’ health that can be hard to start — with families, coaches, and communities.',
+    body: 'We help open up the conversations around boys’ health that can be hard to start, with families, coaches, and communities.',
   },
   {
     letter: 'E',
@@ -20,13 +20,11 @@ const pillars = [
 
 export function Mission() {
   return (
-    <section id="mission" className="scroll-mt-20 border-t border-border/70 bg-card">
-      <div className="mx-auto max-w-6xl px-5 py-14 md:px-8 md:py-20">
+    <section id="mission" className="scroll-mt-24 border-t border-border/70 bg-card">
+      <div className="mx-auto max-w-6xl px-5 py-12 md:px-8 md:py-16">
         <Reveal className="grid gap-10 md:grid-cols-12 md:gap-14">
           <div className="md:col-span-5">
-            <p className="text-xs font-semibold uppercase tracking-[0.18em] text-primary">
-              Our Mission
-            </p>
+            <p className="flex items-center gap-3 text-sm font-medium text-primary"><span className="h-px w-6 bg-primary/40" aria-hidden />Our Mission</p>
             <h2 className="mt-4 text-balance font-serif text-3xl font-semibold leading-tight tracking-tight text-foreground md:text-4xl">
               Early awareness and detection can make a huge difference.
             </h2>
@@ -46,10 +44,10 @@ export function Mission() {
           </div>
         </Reveal>
 
-        <div className="mt-10 grid gap-4 md:grid-cols-3">
+        <div className="mt-12 grid gap-8 md:grid-cols-3 md:gap-10">
           {pillars.map((p, i) => (
             <Reveal key={p.title} delay={i * 80}>
-              <div className="h-full rounded-2xl border border-border bg-background p-6 transition-all duration-200 hover:-translate-y-1 hover:border-primary/40 hover:shadow-lg hover:shadow-primary/5">
+              <div className="h-full border-t border-border pt-6">
                 <div
                   className={`inline-flex h-11 min-w-11 items-center justify-center rounded-xl bg-primary/10 px-2 font-serif font-semibold text-primary ${
                     p.letter.length > 1 ? 'text-base' : 'text-xl'
