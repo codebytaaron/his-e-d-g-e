@@ -82,9 +82,6 @@ export function SiteHeader() {
               <span className="font-serif text-[15px] font-semibold tracking-tight text-foreground">
                 His E.D.G.E.
               </span>
-              <span className="mt-[3px] hidden text-[9px] font-medium uppercase tracking-[0.16em] text-muted-foreground lg:block">
-                Educate · Guide · Empower
-              </span>
             </span>
           </a>
 
