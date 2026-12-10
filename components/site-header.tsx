@@ -10,6 +10,7 @@ const links = [
   { label: 'Leadership', href: '#leadership' },
   { label: 'Resources', href: '#resources' },
   { label: 'Blog Updates', href: '#', comingSoon: true },
+  { label: 'FAQ', href: '#faq' },
   { label: 'Contact', href: '#contact' },
 ]
 

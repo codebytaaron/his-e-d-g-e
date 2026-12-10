@@ -5,6 +5,7 @@ import { Focus } from '@/components/focus'
 import { QuoteBand } from '@/components/quote-band'
 import { Leadership } from '@/components/leadership'
 import { Resources } from '@/components/resources'
+import { Faq } from '@/components/faq'
 import { GetInvolved } from '@/components/get-involved'
 import { SiteFooter } from '@/components/site-footer'
 
@@ -25,6 +26,7 @@ export default function Page() {
         <QuoteBand />
         <Leadership />
         <Resources />
+        <Faq />
         <GetInvolved />
       </main>
       <SiteFooter />

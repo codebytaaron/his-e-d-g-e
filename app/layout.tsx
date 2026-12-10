@@ -13,7 +13,7 @@ const fraunces = Fraunces({
   variable: '--font-fraunces',
 })
 
-const siteTitle = 'His E.D.G.E. | Educate. Guide. Empower.'
+const siteTitle = 'His E.D.G.E. | Testicular Cancer Awareness Nonprofit in New Jersey'
 const siteDescription =
   'His E.D.G.E. is a New Jersey 501(c)(3) nonprofit that educates, guides, and empowers adolescent boys, young men, and their families through health awareness, with a current focus on testicular cancer.'
 
@@ -74,20 +74,11 @@ export const metadata: Metadata = {
     siteName: 'His E.D.G.E.',
     title: siteTitle,
     description: siteDescription,
-    images: [
-      {
-        url: '/his-edge-logo.jpeg',
-        width: 1200,
-        height: 1200,
-        alt: 'His E.D.G.E., a New Jersey 501(c)(3) nonprofit, logo',
-      },
-    ],
   },
   twitter: {
-    card: 'summary',
+    card: 'summary_large_image',
     title: siteTitle,
     description: siteDescription,
-    images: ['/his-edge-logo.jpeg'],
   },
 }
 
@@ -137,6 +128,7 @@ const jsonLd = {
         'https://facebook.com/61581796996285',
         'https://www.linkedin.com/company/hisedge/',
       ],
+      foundingLocation: { '@type': 'Place', name: 'Matawan, New Jersey' },
       founder: {
         '@type': 'Person',
         name: 'Kelly Cannizzo',

@@ -5,6 +5,7 @@ const nav = [
   { label: 'Our Focus', href: '#focus' },
   { label: 'Leadership', href: '#leadership' },
   { label: 'Resources', href: '#resources' },
+  { label: 'FAQ', href: '#faq' },
   { label: 'Contact', href: '#contact' },
 ]
 
@@ -34,6 +35,10 @@ export function SiteFooter() {
             <p className="mt-3 max-w-sm text-sm leading-relaxed text-muted-foreground">
               A New Jersey 501(c)(3) nonprofit corporation, educating and empowering young men and their
               families through health awareness.
+            </p>
+            <p className="mt-3 max-w-sm text-xs leading-relaxed text-muted-foreground">
+              His E.D.G.E. provides health education and awareness, not medical advice. If you
+              have a health concern, please talk to a doctor.
             </p>
           </div>
 
