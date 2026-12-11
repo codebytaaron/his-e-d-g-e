@@ -7,21 +7,3 @@ Website for His E.D.G.E., a New Jersey 501(c)(3) nonprofit that educates, guides
 ## Stack
 
 Next.js, React, Tailwind CSS, deployed on Vercel. Every push to `main` deploys.
-
-## Develop
-
-```bash
-pnpm install
-pnpm dev
-```
-
-## Blog
-
-Posts live in `content/posts/` and are published from `/admin`. Production needs these environment variables in Vercel:
-
-- `ADMIN_PASSWORD`: admin login password
-- `GITHUB_TOKEN`: token with write access to this repo, used to publish posts
-
-## Contact
-
-hisedgenj@gmail.com
