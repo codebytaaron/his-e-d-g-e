@@ -16,7 +16,7 @@ export function Awareness() {
       <div className="mx-auto grid max-w-6xl items-center gap-10 px-5 py-12 md:grid-cols-12 md:gap-14 md:px-8 md:py-16">
         <Reveal className="md:col-span-5">
           <div className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-muted">
-            <Image src={photos.doctor.src} alt={photos.doctor.alt} fill sizes="(min-width: 768px) 40vw, 100vw" className="object-cover" />
+            <Image src={photos.checkup.src} alt={photos.checkup.alt} fill sizes="(min-width: 768px) 40vw, 100vw" className="object-cover" />
           </div>
         </Reveal>
         <Reveal delay={80} className="md:col-span-7">

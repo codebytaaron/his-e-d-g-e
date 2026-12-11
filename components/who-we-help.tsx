@@ -5,7 +5,7 @@ import { Reveal } from '@/components/reveal'
 
 const groups = [
   {
-    photo: photos.youngMen,
+    photo: photos.youngMan,
     title: 'Young men',
     body: 'Clear, honest health information so boys and young men know what to watch for and feel confident speaking up.',
   },
@@ -15,8 +15,8 @@ const groups = [
     body: 'Support for parents and families starting the health conversations that can be hard to begin.',
   },
   {
-    photo: photos.coaches,
-    title: 'Coaches & communities',
+    photo: photos.classroom,
+    title: 'Schools & communities',
     body: 'Working with educators, coaches, and community leaders who are trusted voices in young men’s lives.',
   },
 ]
