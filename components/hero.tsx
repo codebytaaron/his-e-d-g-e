@@ -27,17 +27,17 @@ export function Hero() {
 
           <div className="mt-7 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <a
-              href="#contact"
+              href="/get-involved"
               className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-primary px-7 py-3 text-base font-semibold text-primary-foreground transition-all duration-200 hover:bg-primary/90 sm:w-auto"
             >
               Partner with us
               <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" />
             </a>
             <a
-              href="#mission"
+              href="/about"
               className="inline-flex w-full items-center justify-center rounded-full border border-border bg-card px-7 py-3 text-base font-semibold text-foreground transition-all duration-200 hover:bg-muted hover:shadow-md sm:w-auto"
             >
-              Learn our mission
+              About us
             </a>
           </div>
 

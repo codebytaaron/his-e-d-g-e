@@ -1,5 +1,7 @@
 import { SiteHeader } from '@/components/site-header'
 import { Hero } from '@/components/hero'
+import { WhoWeHelp } from '@/components/who-we-help'
+import { Awareness } from '@/components/awareness'
 import { Mission } from '@/components/mission'
 import { Focus } from '@/components/focus'
 import { QuoteBand } from '@/components/quote-band'
@@ -21,8 +23,10 @@ export default function Page() {
           understand their health and catch warning signs early.
         </p>
         <Hero />
+        <WhoWeHelp />
         <Mission />
         <Focus />
+        <Awareness />
         <QuoteBand />
         <Leadership />
         <Resources />

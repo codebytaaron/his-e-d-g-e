@@ -19,6 +19,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'monthly',
       priority: 1,
     },
+    ...['/about', '/testicular-cancer-awareness', '/resources', '/faq', '/get-involved'].map(
+      (path) => ({
+        url: `${siteUrl}${path}`,
+        lastModified: new Date(),
+        changeFrequency: 'monthly' as const,
+        priority: path === '/testicular-cancer-awareness' ? 0.9 : 0.8,
+      }),
+    ),
     {
       url: `${siteUrl}/blog`,
       lastModified: new Date(),

@@ -41,13 +41,15 @@ const faqJsonLd = {
   })),
 }
 
-export function Faq() {
+export function Faq({ schema = false }: { schema?: boolean }) {
   return (
     <section id="faq" className="scroll-mt-24 border-t border-border/70 bg-card">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
-      />
+      {schema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        />
+      )}
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-12 md:grid-cols-12 md:gap-14 md:px-8 md:py-16">
         <Reveal className="md:col-span-4">
           <p className="flex items-center gap-3 text-sm font-medium text-primary">

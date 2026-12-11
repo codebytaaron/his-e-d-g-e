@@ -1,12 +1,12 @@
 import Image from 'next/image'
 
 const nav = [
-  { label: 'Mission', href: '#mission' },
-  { label: 'Our Focus', href: '#focus' },
-  { label: 'Leadership', href: '#leadership' },
-  { label: 'Resources', href: '#resources' },
-  { label: 'FAQ', href: '#faq' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'About', href: '/about' },
+  { label: 'Testicular Cancer Awareness', href: '/testicular-cancer-awareness' },
+  { label: 'Resources', href: '/resources' },
+  { label: 'FAQ', href: '/faq' },
+  { label: 'Get Involved', href: '/get-involved' },
+  { label: 'Blog', href: '/blog' },
 ]
 
 export function SiteFooter() {

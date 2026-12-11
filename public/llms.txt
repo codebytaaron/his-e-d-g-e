@@ -17,6 +17,11 @@ His E.D.G.E. is a health-awareness and education nonprofit. It does not provide 
 ## Pages
 
 - [Home](https://www.hisedge.org/): mission, focus, leadership, resources, and contact
+- [About](https://www.hisedge.org/about): mission, who we help, and leadership
+- [Testicular Cancer Awareness](https://www.hisedge.org/testicular-cancer-awareness): why early awareness matters
+- [Resources](https://www.hisedge.org/resources): trusted organizations before and after a diagnosis
+- [FAQ](https://www.hisedge.org/faq): common questions
+- [Get Involved](https://www.hisedge.org/get-involved): partner with or contact His E.D.G.E.
 - [Blog](https://www.hisedge.org/blog): news and updates
 - [Full text for AI assistants](https://www.hisedge.org/llms-full.txt)
 

@@ -1,20 +1,18 @@
 'use client'
 
 import { useEffect, useState } from 'react'
+import { usePathname } from 'next/navigation'
 import Image from 'next/image'
 import { Menu, X } from 'lucide-react'
 
 const links = [
-  { label: 'Mission', href: '#mission' },
-  { label: 'Our Focus', href: '#focus' },
-  { label: 'Leadership', href: '#leadership' },
-  { label: 'Resources', href: '#resources' },
+  { label: 'About', href: '/about' },
+  { label: 'Awareness', href: '/testicular-cancer-awareness' },
+  { label: 'Resources', href: '/resources' },
   { label: 'Blog Updates', href: '#', comingSoon: true },
-  { label: 'FAQ', href: '#faq' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'FAQ', href: '/faq' },
+  { label: 'Get Involved', href: '/get-involved' },
 ]
-
-const sectionIds = links.filter((l) => !l.comingSoon).map((l) => l.href.slice(1))
 
 const comingSoonBadge = (
   <span className="rounded-full bg-foreground/[0.06] px-1.5 py-px text-[9px] font-semibold uppercase tracking-wider text-muted-foreground">
@@ -24,35 +22,7 @@ const comingSoonBadge = (
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false)
-  const [active, setActive] = useState('')
-
-  // Active section: the last section whose top has passed ~35% of the viewport.
-  useEffect(() => {
-    let frame = 0
-    const update = () => {
-      frame = 0
-      const line = window.innerHeight * 0.35
-      let current = ''
-      for (const id of sectionIds) {
-        const el = document.getElementById(id)
-        if (el && el.getBoundingClientRect().top <= line) current = `#${id}`
-      }
-      const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4
-      if (atBottom) current = '#contact'
-      setActive(current)
-    }
-    const onScroll = () => {
-      if (!frame) frame = requestAnimationFrame(update)
-    }
-    update()
-    window.addEventListener('scroll', onScroll, { passive: true })
-    window.addEventListener('resize', onScroll)
-    return () => {
-      window.removeEventListener('scroll', onScroll)
-      window.removeEventListener('resize', onScroll)
-      if (frame) cancelAnimationFrame(frame)
-    }
-  }, [])
+  const active = usePathname()
 
   useEffect(() => {
     if (!open) return
@@ -66,7 +36,7 @@ export function SiteHeader() {
       <div className="pointer-events-auto relative mx-auto max-w-5xl">
         <div className="flex items-center justify-between gap-2 rounded-full border border-black/[0.06] bg-background/75 py-1.5 pl-2 pr-1.5 shadow-[0_1px_2px_rgba(30,20,60,0.05),0_8px_30px_-8px_rgba(30,20,60,0.14)] backdrop-blur-xl backdrop-saturate-150 [isolation:isolate] lg:pr-2">
           <a
-            href="#top"
+            href="/"
             className="flex items-center gap-2.5 rounded-full py-0.5 pr-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
             aria-label="His E.D.G.E. home"
           >
@@ -115,7 +85,7 @@ export function SiteHeader() {
 
           <div className="flex items-center gap-1">
             <a
-              href="#contact"
+              href="/get-involved"
               className="rounded-full bg-primary px-4 py-2 whitespace-nowrap text-[13px] font-semibold text-primary-foreground transition-colors duration-200 hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
             >
               Partner with us
