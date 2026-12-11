@@ -1,121 +1,90 @@
 import Image from 'next/image'
+import Link from 'next/link'
 
-const nav = [
+const explore = [
   { label: 'About', href: '/about' },
-  { label: 'Testicular Cancer Awareness', href: '/testicular-cancer-awareness' },
+  { label: 'Awareness', href: '/testicular-cancer-awareness' },
   { label: 'Resources', href: '/resources' },
   { label: 'FAQ', href: '/faq' },
   { label: 'Get Involved', href: '/get-involved' },
   { label: 'Blog', href: '/blog' },
 ]
 
+const follow = [
+  { label: 'Facebook', href: 'https://facebook.com/61581796996285' },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/company/hisedge/' },
+  { label: 'Kelly Cannizzo on LinkedIn', href: 'https://www.linkedin.com/in/kelly-cannizzo-5a720a86' },
+]
+
+const heading = 'text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground'
+const link = 'text-sm text-foreground/80 transition-colors hover:text-primary'
+
 export function SiteFooter() {
   return (
     <footer className="border-t border-border/70 bg-card">
-      <div className="mx-auto max-w-6xl px-5 py-10 md:px-8">
-        <div className="grid gap-8 md:grid-cols-12">
-          <div className="md:col-span-5">
-            <div className="flex items-center gap-3">
+      <div className="mx-auto max-w-6xl px-5 pb-6 pt-10 md:px-8">
+        <div className="grid gap-8 md:grid-cols-[1.4fr_1fr_1fr] md:gap-12">
+          <div>
+            <Link href="/" className="inline-flex items-center gap-2.5">
               <Image
                 src="/his-edge-logo.jpeg"
                 alt="His E.D.G.E. logo"
-                width={36}
-                height={36}
-                className="h-9 w-9 rounded-md object-contain"
+                width={32}
+                height={32}
+                className="h-8 w-8 rounded-full object-contain"
               />
-              <span className="flex flex-col leading-none">
-                <span className="font-serif text-base font-semibold tracking-tight text-foreground">
-                  His E.D.G.E.
-                </span>
-                <span className="mt-1 text-[10px] font-medium uppercase tracking-[0.18em] text-muted-foreground">
-                  Educate · Guide · Empower
-                </span>
+              <span className="font-serif text-base font-semibold tracking-tight text-foreground">
+                His E.D.G.E.
               </span>
-            </div>
-            <p className="mt-3 max-w-sm text-sm leading-relaxed text-muted-foreground">
-              A New Jersey 501(c)(3) nonprofit corporation, educating and empowering young men and their
+            </Link>
+            <p className="mt-3 max-w-xs text-sm leading-relaxed text-muted-foreground">
+              A New Jersey 501(c)(3) nonprofit educating and empowering young men and their
               families through health awareness.
             </p>
-            <p className="mt-3 max-w-sm text-xs leading-relaxed text-muted-foreground">
-              His E.D.G.E. provides health education and awareness, not medical advice. If you
-              have a health concern, please talk to a doctor.
-            </p>
+            <a href="mailto:hisedgenj@gmail.com" className={`mt-3 inline-block font-medium ${link}`}>
+              hisedgenj@gmail.com
+            </a>
           </div>
 
-          <div className="md:col-span-3">
-            <span className="text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">
-              Explore
-            </span>
-            <ul className="mt-3 flex flex-col gap-2 text-sm">
-              {nav.map((l) => (
+          <nav aria-label="Footer">
+            <p className={heading}>Explore</p>
+            <ul className="mt-3 grid grid-cols-2 gap-x-6 gap-y-2">
+              {explore.map((l) => (
                 <li key={l.href}>
-                  <a href={l.href} className="text-foreground transition-colors hover:text-primary">
+                  <Link href={l.href} className={link}>
+                    {l.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
+
+          <div>
+            <p className={heading}>Follow</p>
+            <ul className="mt-3 space-y-2">
+              {follow.map((l) => (
+                <li key={l.href}>
+                  <a href={l.href} target="_blank" rel="noopener noreferrer" className={link}>
                     {l.label}
                   </a>
                 </li>
               ))}
             </ul>
           </div>
-
-          <div className="md:col-span-4">
-            <span className="text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">
-              Connect
-            </span>
-            <ul className="mt-3 flex flex-col gap-2 text-sm">
-              <li>
-                <a
-                  href="mailto:hisedgenj@gmail.com"
-                  className="text-foreground transition-colors hover:text-primary"
-                >
-                  hisedgenj@gmail.com
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://www.linkedin.com/company/hisedge/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-foreground transition-colors hover:text-primary"
-                >
-                  His E.D.G.E. on LinkedIn
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://www.linkedin.com/in/kelly-cannizzo-5a720a86"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-foreground transition-colors hover:text-primary"
-                >
-                  Kelly Cannizzo on LinkedIn
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://facebook.com/61581796996285"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-foreground transition-colors hover:text-primary"
-                >
-                  His E.D.G.E. on Facebook
-                </a>
-              </li>
-            </ul>
-          </div>
         </div>
 
-        <div className="mt-8 flex flex-col gap-2 border-t border-border/70 pt-5 sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-xs text-muted-foreground">
-            © {new Date().getFullYear()} His E.D.G.E. All rights reserved.
+        <div className="mt-10 flex flex-col gap-2 border-t border-border/70 pt-5 text-xs text-muted-foreground md:flex-row md:items-center md:justify-between">
+          <p>
+            © {new Date().getFullYear()} His E.D.G.E. · Matawan, New Jersey · 501(c)(3) nonprofit
           </p>
-          <p className="text-xs text-muted-foreground">Matawan, New Jersey · 501(c)(3) nonprofit</p>
-          <p className="text-xs text-muted-foreground">
-            Site developed and maintained by{' '}
+          <p>Health education and awareness, not medical advice. Talk to a doctor about any health concern.</p>
+          <p>
+            Site by{' '}
             <a
               href="https://www.usezylos.com"
               target="_blank"
               rel="noopener noreferrer"
-              className="underline underline-offset-2 transition-colors hover:text-foreground"
+              className="underline underline-offset-2 hover:text-foreground"
             >
               Zylos
             </a>
